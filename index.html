@@ -1,0 +1,87 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Press: Mirror Puzzle | Sliding puzzle game for iPhone and Mac</title><meta name="description" content="Swipe once and the beads move in both trays. Play a three-move puzzle and explore 24 themes in Press for iPhone, iPad, Mac and Apple TV.">
+<meta name="theme-color" content="#ffdf66">
+<meta property="og:title" content="Press: Mirror Puzzle — Play how you feel">
+<meta property="og:description" content="Two trays. One swipe. Watch the film and explore all 24 themes.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://pressmirrorpuzzle.github.io/">
+<meta property="og:image:alt" content="Press: Mirror Puzzle. Play how you feel.">
+<meta property="og:image" content="https://pressmirrorpuzzle.github.io/share.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="apple-touch-icon" href="icon.png"><link rel="preload" as="image" href="art/Classic-tray.avif">
+<link rel="icon" href="icon.png"><link rel="preload" as="font" type="font/woff2" crossorigin href="round.woff2"><link rel="stylesheet" href="play.css?v=31385fc00adb"><link rel="canonical" href="https://pressmirrorpuzzle.github.io/"><style>.orbit > :nth-child(n+7){display:none}</style></head>
+<body><main>
+<section class="hero" id="top">
+<header><a class="brand" href="#top"><img src="icon.png" alt="">Press</a>
+<button id="menu" aria-label="Menu" aria-controls="links" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg></button>
+<nav id="links" aria-label="Main"><a href="#how">How it works</a><a href="#film">Film</a><a href="#themes">Themes</a><a href="#daily">Daily Puzzle</a><a href="help.html">Support</a></nav>
+<a class="beta" href="https://testflight.apple.com/join/Us1P4hKe">Join the beta <span><svg class="arrow" aria-hidden="true" viewBox="0 0 20 20"><path d="M4 16 16 4M5 4h11v11"/></svg></span></a></header>
+<div class="split">
+<div class="copy"><h1>Play how<br>you feel<img src="art/Classic-bead.png" alt="."></h1>
+<p>Two trays. One swipe. The perfect move for one tray just messed up the other. Sorry about that.</p>
+<a class="pill" id="watch" href="#film"><i></i>Watch the film</a></div>
+<div class="stage" aria-hidden="true"><div class="float">
+<div class="board" data-theme="Classic"></div>
+<svg class="spark" viewBox="0 0 100 100"><path d="M58 84L14 68M71 64L42 23M91 54L93 16"/></svg>
+<img class="loose" src="art/Classic-bead.png" alt=""><img class="halo" src="art/Classic-ring.png" alt="">
+<div class="note">Looks easy, right?<svg viewBox="0 0 110 65"><path d="M5 46Q76 67 96 9M70 16L97 7L102 34"/></svg></div>
+</div></div>
+</div>
+<a class="scroll" href="#how" aria-label="Scroll to see how it works"><svg class="arrow" aria-hidden="true" viewBox="0 0 20 20"><path d="M10 2v16m-7-7 7 7 7-7"/></svg></a>
+<svg class="wave" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 38 Q210 -18 489 49 T1010 51 T1440 29 V100 H0Z"/></svg>
+</section>
+<section id="how"><div class="pin">
+<h2>One swipe. <em>Two opinions.</em></h2>
+<p>Swipe right and the beads in both trays slide right. Great move for Tray A. Tray B would like a word.</p>
+<div class="pair"><div class="board" data-theme="Classic"></div><button class="key" id="mirror" aria-label="Press to mirror loose beads" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 40 34"><path d="M36 9H4l8-7M4 9l8 7M4 25h32l-8-7M36 25l-8 7"/></svg>PRESS</button><div class="board" data-theme="Classic"></div></div>
+<p><b>Press</b> sends loose beads to their mirror positions in the other tray. Beads in rings stay put.</p>
+<div class="try"><button class="pill" id="play">Your turn</button><span role="status" id="demoStatus">Fill both rings.</span></div>
+</div></section>
+<section id="film"><div class="theatre"><small>Press presents</small><h2>Meet the bead.</h2>
+<p>78 seconds. The bead does its own stunts.</p>
+<video controls playsinline preload="none" poster="poster-581.jpg?v=9b72e82e7873" src="press.mp4" aria-label="The Press launch film"><track kind="captions" srclang="en" label="English" src="film.vtt"></video>
+<details class="description"><summary>Film description</summary><p>An orange bead introduces its two trays. A swipe sends the beads sliding together. Press swaps them across the mirror until they settle into rings. The bead tries on different themes, including a trip to a cupcake. The same Daily Puzzle travels around the world. The game moves from iPhone to iPad, a folding swipe pad, a Mac and a family gathered around Apple TV. The bead finds its place in the Press logo.</p></details>
+<a href="https://youtu.be/dwNS2OK7d1I">Watch on YouTube <svg class="arrow" aria-hidden="true" viewBox="0 0 20 20"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div></section>
+<section id="themes"><div class="show"><div class="scenery" aria-hidden="true"></div><h2>24 themes. <em>One mood swing.</em></h2>
+<p>Snow today. Haunted Manor tomorrow. Or cake. I don’t know what kind of week you’ve had.</p><div class="track" role="group" aria-label="All 24 themes"><figure data-line="Where it all started."><div aria-hidden="true" class="board" data-theme="Classic"></div><figcaption>Classic</figcaption></figure>
+<figure data-line="The candles are lit. Nobody lit them."><div aria-hidden="true" class="board" data-theme="HauntedManor"></div><figcaption>Haunted Manor</figcaption></figure>
+<figure data-line="A little spring, whenever you like."><div aria-hidden="true" class="board" data-theme="Blossom"></div><figcaption>Blossom</figcaption></figure>
+<figure data-line="A pearl, a rock, a ripple."><div aria-hidden="true" class="board" data-theme="Tidepool"></div><figcaption>Tidepool</figcaption></figure>
+<figure data-line="Please don’t eat the walls."><div aria-hidden="true" class="board" data-theme="Bakery"></div><figcaption>Bakery</figcaption></figure>
+<figure data-line="Even in space, you’re out of moves."><div aria-hidden="true" class="board" data-theme="Cosmos"></div><figcaption>Cosmos</figcaption></figure>
+<figure data-line="Swipe like your grandmother’s watching."><div aria-hidden="true" class="board" data-theme="Porcelain"></div><figcaption>Porcelain</figcaption></figure>
+<figure data-line="A little wild around the edges."><div aria-hidden="true" class="board" data-theme="Safari"></div><figcaption>Safari</figcaption></figure>
+<figure data-line="You brought sunglasses, right?"><div aria-hidden="true" class="board" data-theme="Neon"></div><figcaption>Neon</figcaption></figure>
+<figure data-line="Smooth stones. Take your time."><div aria-hidden="true" class="board" data-theme="Riverbed"></div><figcaption>Riverbed</figcaption></figure>
+<figure data-line="Zero sugar. I checked."><div aria-hidden="true" class="board" data-theme="Gumball"></div><figcaption>Gumball</figcaption></figure>
+<figure data-line="X marks the ring."><div aria-hidden="true" class="board" data-theme="PiratesCove"></div><figcaption>Pirate’s Cove</figcaption></figure>
+<figure data-line="The snow comes free."><div aria-hidden="true" class="board" data-theme="Frost"></div><figcaption>Frost</figcaption></figure>
+<figure data-line="Measure twice. Swipe once."><div aria-hidden="true" class="board" data-theme="Workshop"></div><figcaption>Workshop</figcaption></figure>
+<figure data-line="Look at the carving. No, closer."><div aria-hidden="true" class="board" data-theme="Jade"></div><figcaption>Jade</figcaption></figure>
+<figure data-line="Open late. So are you."><div aria-hidden="true" class="board" data-theme="Diner"></div><figcaption>Diner</figcaption></figure>
+<figure data-line="The robots solved it already."><div aria-hidden="true" class="board" data-theme="RobotLab"></div><figcaption>Robot Lab</figcaption></figure>
+<figure data-line="Autumn without the raking."><div aria-hidden="true" class="board" data-theme="Orchard"></div><figcaption>Orchard</figcaption></figure>
+<figure data-line="Feels expensive. Play accordingly."><div aria-hidden="true" class="board" data-theme="Marble"></div><figcaption>Marble</figcaption></figure>
+<figure data-line="Warm light for a long evening."><div aria-hidden="true" class="board" data-theme="Lantern"></div><figcaption>Lantern</figcaption></figure>
+<figure data-line="Your yarn. The cat disagrees."><div aria-hidden="true" class="board" data-theme="CatCafe"></div><figcaption>Cat Café</figcaption></figure>
+<figure data-line="Just one more before bed."><div aria-hidden="true" class="board" data-theme="ToyBox"></div><figcaption>Toy Box</figcaption></figure>
+<figure data-line="A little sun on the tiles."><div aria-hidden="true" class="board" data-theme="Terracotta"></div><figcaption>Terracotta</figcaption></figure>
+<figure data-line="I couldn’t resist the name."><div aria-hidden="true" class="board" data-theme="Letterpress"></div><figcaption>Letterpress</figcaption></figure></div><div id="quip"></div><div class="paging"><div class="dots" role="group" aria-label="Choose theme"></div><a href="#daily">Skip ahead ↓</a></div>
+<p>Classic and Frost are free. Unlock other themes with seals you earn by playing or through in-app purchases.</p></div></section>
+<section id="daily"><div class="end"><small>The Daily Puzzle</small><h2>Same puzzle.<br>Different excuses.</h2>
+<p>A new puzzle every day, the same one for everyone. The clock starts when you open it. Maybe finish chewing first.</p></div>
+<div class="dailyArt"><div class="clock">Sample round <time>00:00</time></div><div class="sample" role="img" aria-label="A Daily Puzzle from Press in Cosmos. Two rings on the left and one on the right."><div class="board"></div><div class="board"></div></div><div class="budget">5 moves left</div></div></section>
+<section id="maker"><div class="orbit" aria-hidden="true"><img src="art/Gumball-bead.webp" alt="" fetchpriority="low"><img src="art/Tidepool-bead.webp" alt="" fetchpriority="low"><img src="art/Blossom-bead.webp" alt="" fetchpriority="low"><img src="art/Neon-bead.webp" alt="" fetchpriority="low"><img src="art/Jade-bead.webp" alt="" fetchpriority="low"><img src="art/Bakery-bead.webp" alt="" fetchpriority="low"></div><div class="signed"><small>A note from Kenson</small><h2>Sometimes I just want <br>to see <em>purple.</em></h2><p>I’ve always felt that games should have a little of our personality in them. Every day is different, and I wanted a game that could reflect how I was feeling that day. So I made Press.</p><p class="signature">Kenson Kamutu</p></div><div class="launch"><img alt="" width="91" height="91" loading="lazy" src="icon.png"><h3>Press: Mirror Puzzle</h3>
+<a class="pill" href="https://testflight.apple.com/join/Us1P4hKe">Join the beta <svg class="arrow" aria-hidden="true" viewBox="0 0 20 20"><path d="M4 16 16 4M5 4h11v11"/></svg></a><p class="devices">iPhone · iPad · Mac · Apple TV</p></div></section>
+</main><footer><a class="brand" href="#top"><img src="icon.png" alt="">Press</a><a href="help.html">Support</a><a href="privacy.html">Privacy</a><a href="mailto:pressmirrorpuzzle@gmail.com?subject=Press">Contact</a><a href="#top">Back to top ↑</a></footer>
+<dialog id="trial" aria-labelledby="trialTitle">
+<button id="close" aria-label="Close puzzle">×</button>
+<h2 id="trialTitle">Your turn.</h2>
+<p id="instructions">Fill both rings in three moves. Swipe either tray or use the arrows. Press swaps the loose beads.</p>
+<div class="game"><div class="board" data-theme="Classic" role="img"></div><button class="key" id="movePress" aria-label="Press to mirror loose beads"><svg aria-hidden="true" viewBox="0 0 40 34"><path d="M36 9H4l8-7M4 9l8 7M4 25h32l-8-7M36 25l-8 7"/></svg>PRESS</button><div class="board" data-theme="Classic" role="img"></div></div>
+<p id="feedback" role="status" aria-live="polite"></p>
+<div class="moves" aria-label="Move beads"></div>
+<div class="tools"><button id="reset">Restart</button><button id="hint">Hint</button><button id="finish" hidden>Continue</button></div>
+</dialog>
+<noscript><style>#how,#themes{height:auto}.stage,.pair,.paging,.track,#menu,.try,.dailyArt{display:none}.copy{width:100%}.show{background:#102140}.show:after{content:"";display:block;background:url(trays.jpg) center/contain no-repeat;width:min(90%,850px);aspect-ratio:1360/520}</style></noscript><script src="press-site.js?v=9a14da1f18be"></script><script src="puzzle.js?v=538099bc649c"></script></body></html>
